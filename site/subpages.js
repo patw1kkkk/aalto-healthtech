@@ -2,6 +2,7 @@ const pageParams = new URLSearchParams(location.search);
 
 function setupEvents(filterBar) {
   const filters = [...filterBar.querySelectorAll('[data-filter]')];
+  const nextSection = document.getElementById('next-event');
   const upcoming = document.getElementById('upcoming-events');
   const past = document.getElementById('past-events');
   const upcomingEmpty = document.getElementById('upcoming-empty');
@@ -18,6 +19,15 @@ function setupEvents(filterBar) {
   for (const event of [...upcoming.children]) {
     if (event.querySelector('time').dateTime < today) past.prepend(event);
   }
+
+  const nextEvent = upcoming.firstElementChild;
+  if (nextEvent) {
+    nextSection.append(nextEvent);
+    nextSection.hidden = false;
+  }
+  upcomingEmpty.textContent = nextEvent
+    ? 'No other upcoming events match this filter.'
+    : 'No upcoming events are scheduled.';
 
   function applyFilter(category) {
     for (const button of filters) {
@@ -36,7 +46,7 @@ function setupEvents(filterBar) {
     const [upcomingCount, pastCount] = counts;
     upcomingEmpty.hidden = upcomingCount > 0;
     pastEmpty.hidden = pastCount > 0;
-    results.textContent = `${upcomingCount} upcoming, ${pastCount} past`;
+    results.textContent = `${upcomingCount}${nextEvent ? ' more' : ''} upcoming, ${pastCount} past`;
   }
 
   filterBar.hidden = false;
@@ -44,7 +54,9 @@ function setupEvents(filterBar) {
   const requestedCategory = requested === 'LUMA Keynote Nights' ? 'After Hours' : requested;
   const selected = filters.find(button => button.dataset.filter === requestedCategory);
   const target = document.getElementById(location.hash.slice(1));
-  const linkedCategory = target?.classList.contains('event-card') ? target.dataset.category : null;
+  const linkedCategory = target?.matches('#upcoming-events > .event-card, #past-events > .event-card')
+    ? target.dataset.category
+    : null;
   const category = selected?.dataset.filter ?? 'All';
   applyFilter(linkedCategory && category !== 'All' ? linkedCategory : category);
 

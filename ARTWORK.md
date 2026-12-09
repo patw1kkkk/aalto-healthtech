@@ -8,10 +8,14 @@
 | [networking-dinner.png](site/assets/networking-dinner.png) | User-supplied networking dinner photograph in the homepage About section, displayed in its original square composition |
 | [neuron.jpg](site/assets/neuron.jpg), [scanner.jpg](site/assets/scanner.jpg), [heart.jpg](site/assets/heart.jpg) | Scientific artwork for the Hackathons, Excursions and After Hours cards, respectively |
 | [next-up-art.png](site/assets/next-up-art.png) | User-supplied red and blue artwork in the homepage Next Up card |
-| [scan.jpg](site/assets/scan.jpg) | Cyan axial head scan with red vessels in the lead upcoming event on the Events page |
+| [scan.jpg](site/assets/scan.jpg) | Cyan axial head scan with red vessels shown beside its event on the Events page, including in the archive |
 | [get-involved-lab.jpg](site/assets/get-involved-lab.jpg) | User-supplied lab image behind the homepage’s Get involved section |
 
-The homepage uses existing scientific images as replaceable artwork. [home.css](site/home.css) controls responsive crops, shifts the neuron and scanner tones toward the hero palette and darkens the lab image with a uniform overlay for text legibility. The dinner photograph, microscopy, Next Up artwork and scan images have descriptive `alt` text. The homepage About section uses small decorative red and blue SVG line icons alongside the discipline names. The event card art and lab backdrop are decorative. The About board portraits are illustrative preview assets.
+The homepage uses existing scientific images as replaceable artwork. [home.css](site/home.css) controls responsive crops, shifts the neuron and scanner tones toward the hero palette and darkens the lab image with a uniform overlay for text legibility. The dinner photograph, microscopy, Next Up artwork and scan images have descriptive `alt` text. The homepage About section uses small decorative red and blue SVG line icons alongside the discipline names, with a softly glowing white cross for Medicine and a deep-green dollar sign for Business. The event card art and lab backdrop are decorative. The About board portraits are illustrative preview assets.
+
+Careers cards use decorative, schematic street patterns for [Helsinki](site/assets/careers-helsinki.svg), [Espoo](site/assets/careers-espoo.svg) and [Oulu](site/assets/careers-oulu.svg). The artwork fades into the top of each card, with the actual location shown as text beside the employer.
+
+[careers.html](site/careers.html) reuses one static branching circuit drawing around the job board. Thin blue paths and small red and blue terminal rings sit behind the opaque panel. At 800px and below, the upper-right trace is the only one shown.
 
 ## Navbar motion
 

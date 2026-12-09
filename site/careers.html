@@ -8,7 +8,7 @@
   <meta name="description" content="Explore healthtech internships, full-time positions, thesis projects and research opportunities.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M16 3 27 9.5v13L16 29 5 22.5v-13Z M16 7l7.5 4.5M23.5 20.5 16 25M8.5 20.5v-9%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272%27/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css?v=24">
-  <link rel="stylesheet" href="subpages.css">
+  <link rel="stylesheet" href="subpages.css?v=6">
   <script defer src="app.js?v=4"></script>
   <script defer src="subpages.js"></script>
 </head>
@@ -25,108 +25,128 @@
     </nav>
   </header>
   <main id="main" class="subpage careers-page">
-    <div class="career-banner">
-      <div class="page-wrap career-intro">
+    <div class="page-intro career-intro">
+      <div class="page-wrap">
         <h1>Careers<span>.</span></h1>
         <p class="page-lede">Find your next step in healthtech, from a first internship to a role in industry or research.</p>
+        <a class="link career-share" href="contact.html?topic=Opportunity#contact-form">Share an opening</a>
       </div>
     </div>
 
-    <section class="page-wrap career-board" aria-labelledby="job-board-title">
-      <form class="job-filters" id="job-filters" aria-label="Filter opportunities" hidden>
-        <label for="job-search">Search opportunities</label>
-        <input id="job-search" type="search" name="q" placeholder="Job title or organisation">
-        <label for="job-type">Opportunity type</label>
-        <select id="job-type" name="type">
-          <option value="">All types</option>
-          <option value="Internship">Internships</option>
-          <option value="Full-time">Full-time positions</option>
-          <option value="Thesis">Thesis opportunities</option>
-          <option value="Research">Research positions</option>
-        </select>
-        <label for="job-location">Location</label>
-        <select id="job-location" name="location">
-          <option value="">All locations</option>
-          <option>Espoo</option>
-          <option>Helsinki</option>
-          <option>Oulu</option>
-        </select>
-        <button class="link" type="reset">Clear filters</button>
-      </form>
-
-      <div class="job-results">
+    <div class="career-listings">
+      <div class="career-traces" aria-hidden="true">
+        <svg class="career-trace career-trace-top" viewBox="0 0 160 108">
+          <defs>
+            <g id="career-circuit" fill="none">
+              <path class="career-trace-wire" d="M0 61H27Q32 61 36 57L49 44Q53 40 59 40H115
+                M76 40Q82 40 86 36L104 18Q108 14 114 14H142
+                M59 40L79 60Q83 64 89 64H101Q107 64 111 68L129 86Q133 90 139 90H149"/>
+              <circle class="career-trace-pad" cx="146" cy="14" r="4"/>
+              <circle class="career-trace-pad career-trace-pad-red" cx="119" cy="40" r="4"/>
+              <circle class="career-trace-pad" cx="153" cy="90" r="4"/>
+            </g>
+          </defs>
+          <use href="#career-circuit"/>
+        </svg>
+        <svg class="career-trace career-trace-side" viewBox="0 0 160 108">
+          <use href="#career-circuit"/>
+        </svg>
+        <svg class="career-trace career-trace-bottom" viewBox="0 0 160 108">
+          <use href="#career-circuit"/>
+        </svg>
+      </div>
+      <section class="page-wrap career-board" aria-labelledby="job-board-title">
         <div class="job-results-heading">
           <h2 id="job-board-title">Job board</h2>
           <p id="job-count" role="status"></p>
         </div>
         <p class="page-note">Sample listings. Application links lead to each organisation’s careers site.</p>
+        <form class="job-filters" id="job-filters" aria-label="Filter opportunities" hidden>
+          <div class="job-search">
+            <label for="job-search">Search opportunities</label>
+            <input id="job-search" type="search" name="q" placeholder="Job title or organisation">
+          </div>
+          <div>
+            <label for="job-type">Opportunity type</label>
+            <select id="job-type" name="type">
+              <option value="">All types</option>
+              <option value="Internship">Internships</option>
+              <option value="Full-time">Full-time</option>
+              <option value="Thesis">Thesis</option>
+              <option value="Research">Research</option>
+            </select>
+          </div>
+          <div>
+            <label for="job-location">Location</label>
+            <select id="job-location" name="location">
+              <option value="">All locations</option>
+              <option>Espoo</option>
+              <option>Helsinki</option>
+              <option>Oulu</option>
+            </select>
+          </div>
+          <button class="link" type="reset">Clear filters</button>
+        </form>
+
         <div class="job-list">
           <article class="job" data-job-type="Internship" data-location="Helsinki">
             <div>
-              <p class="listing-label">Internship <span aria-hidden="true">/</span> Helsinki</p>
+              <p class="listing-label">Internship</p>
               <h3>Medical device R&D intern</h3>
-              <p class="job-employer">Planmeca</p>
+              <p class="job-employer">Planmeca <span>· Helsinki</span></p>
               <p>Prototype fixtures and run bench tests for dental imaging hardware.</p>
             </div>
             <a class="link" href="https://www.planmeca.com/company/careers/">Application site<span class="sr-only"> · Medical device R&D intern at Planmeca</span></a>
           </article>
           <article class="job" data-job-type="Full-time" data-location="Helsinki">
             <div>
-              <p class="listing-label">Full-time <span aria-hidden="true">/</span> Helsinki</p>
+              <p class="listing-label">Full-time</p>
               <h3>Software engineer, patient monitoring</h3>
-              <p class="job-employer">GE HealthCare</p>
+              <p class="job-employer">GE HealthCare <span>· Helsinki</span></p>
               <p>Build and test software that displays patient data for clinical teams.</p>
             </div>
             <a class="link" href="https://careers.gehealthcare.com/global/en">Application site<span class="sr-only"> · Software engineer, patient monitoring at GE HealthCare</span></a>
           </article>
           <article class="job" data-job-type="Thesis" data-location="Espoo">
             <div>
-              <p class="listing-label">Thesis <span aria-hidden="true">/</span> Espoo</p>
+              <p class="listing-label">Thesis</p>
               <h3>MSc thesis in wearable biosignals</h3>
-              <p class="job-employer">Aalto University</p>
+              <p class="job-employer">Aalto University <span>· Espoo</span></p>
               <p>Study how movement affects heart-rate estimates from wearable sensors.</p>
             </div>
             <a class="link" href="https://www.aalto.fi/en/open-positions">Application site<span class="sr-only"> · MSc thesis in wearable biosignals at Aalto University</span></a>
           </article>
           <article class="job" data-job-type="Research" data-location="Espoo">
             <div>
-              <p class="listing-label">Research <span aria-hidden="true">/</span> Espoo</p>
+              <p class="listing-label">Research</p>
               <h3>Research assistant, biomedical imaging</h3>
-              <p class="job-employer">Aalto University</p>
+              <p class="job-employer">Aalto University <span>· Espoo</span></p>
               <p>Help a research team prepare imaging data and evaluate reconstruction methods.</p>
             </div>
             <a class="link" href="https://www.aalto.fi/en/open-positions">Application site<span class="sr-only"> · Research assistant, biomedical imaging at Aalto University</span></a>
           </article>
           <article class="job" data-job-type="Internship" data-location="Oulu">
             <div>
-              <p class="listing-label">Internship <span aria-hidden="true">/</span> Oulu</p>
+              <p class="listing-label">Internship</p>
               <h3>Sensor validation intern</h3>
-              <p class="job-employer">ŌURA</p>
+              <p class="job-employer">ŌURA <span>· Oulu</span></p>
               <p>Design lab tests and analyse data from wearable optical sensors.</p>
             </div>
             <a class="link" href="https://ouraring.com/careers">Application site<span class="sr-only"> · Sensor validation intern at ŌURA</span></a>
           </article>
           <article class="job" data-job-type="Full-time" data-location="Oulu">
             <div>
-              <p class="listing-label">Full-time <span aria-hidden="true">/</span> Oulu</p>
+              <p class="listing-label">Full-time</p>
               <h3>Data scientist, sleep research</h3>
-              <p class="job-employer">ŌURA</p>
+              <p class="job-employer">ŌURA <span>· Oulu</span></p>
               <p>Evaluate sleep metrics using overnight data from wearables and reference devices.</p>
             </div>
             <a class="link" href="https://ouraring.com/careers">Application site<span class="sr-only"> · Data scientist, sleep research at ŌURA</span></a>
           </article>
         </div>
         <p class="empty-state" id="jobs-empty" hidden>No opportunities match your filters. Try broadening your search.</p>
-      </div>
-    </section>
-
-    <section class="page-wrap career-callout" aria-labelledby="share-opening">
-      <div>
-        <h2 id="share-opening">Share an opening<span>.</span></h2>
-        <p>Hiring for a healthtech role or looking for a thesis student?</p>
-      </div>
-      <a class="action" href="contact.html?topic=Opportunity#contact-form">Contact the team</a>
-    </section>
+      </section>
+    </div>
   </main>
 <footer class="site-footer" id="newsletter">
   <svg class="vascular-art footer-fibres" viewBox="0 0 960 235" preserveAspectRatio="none" aria-hidden="true">

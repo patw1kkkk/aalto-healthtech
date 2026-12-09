@@ -133,6 +133,11 @@
 }
 
 .home-about-fields li:nth-child(even) svg { stroke: var(--red); }
+.home-about-fields li svg.home-about-medicine-icon {
+  stroke: var(--ink);
+  filter: drop-shadow(0 0 2px rgb(255 255 255 / .55));
+}
+.home-about-fields li svg.home-about-business-icon { stroke: #387946; }
 
 .home-about-fields .home-about-closing {
   color: var(--ink);

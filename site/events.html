@@ -8,9 +8,9 @@
   <meta name="description" content="Find upcoming Aalto Healthtech hackathons, excursions, After Hours and networking events.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M16 3 27 9.5v13L16 29 5 22.5v-13Z M16 7l7.5 4.5M23.5 20.5 16 25M8.5 20.5v-9%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272%27/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css?v=24">
-  <link rel="stylesheet" href="subpages.css">
+  <link rel="stylesheet" href="subpages.css?v=5">
   <script defer src="app.js?v=4"></script>
-  <script defer src="subpages.js"></script>
+  <script defer src="subpages.js?v=2"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -34,17 +34,20 @@
     </div>
 
     <div class="page-wrap event-directory">
-      <div class="event-filters" role="group" aria-label="Filter events by format" hidden>
-        <button type="button" data-filter="All" aria-pressed="true">All</button>
-        <button type="button" data-filter="Hackathons" aria-pressed="false">Hackathons</button>
-        <button type="button" data-filter="Excursions" aria-pressed="false">Excursions</button>
-        <button type="button" data-filter="After Hours" aria-pressed="false">After Hours</button>
-        <button type="button" data-filter="Networking Events" aria-pressed="false">Networking Events</button>
-      </div>
-      <p class="sr-only" id="event-results" role="status"></p>
+      <section class="event-next" id="next-event" aria-labelledby="next-event-title" hidden>
+        <h2 id="next-event-title">Next Up</h2>
+      </section>
 
       <section class="event-section event-upcoming" aria-labelledby="upcoming-title">
         <h2 id="upcoming-title">Upcoming</h2>
+        <div class="event-filters" role="group" aria-label="Filter events by format" hidden>
+          <button type="button" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" data-filter="Hackathons" aria-pressed="false">Hackathons</button>
+          <button type="button" data-filter="Excursions" aria-pressed="false">Excursions</button>
+          <button type="button" data-filter="After Hours" aria-pressed="false">After Hours</button>
+          <button type="button" data-filter="Networking Events" aria-pressed="false">Networking Events</button>
+        </div>
+        <p class="sr-only" id="event-results" role="status"></p>
         <div class="event-list" id="upcoming-events">
           <article class="event-card event-lead" id="event-0" data-category="After Hours">
             <time class="event-calendar" datetime="2026-12-03"><strong>03</strong> <span>Dec 2026</span></time>
@@ -90,7 +93,7 @@
             </div>
           </article>
         </div>
-        <p class="empty-state" id="upcoming-empty" hidden>No upcoming events match this filter.</p>
+        <p class="empty-state" id="upcoming-empty" hidden></p>
       </section>
 
       <section class="event-section event-archive" aria-labelledby="past-title">
