@@ -57,7 +57,7 @@ document.querySelectorAll('header a').forEach(link => {
 const demoMode = document.querySelector('meta[name="site-mode"][content="demo"]');
 const submissionForms = document.querySelectorAll('form[action="/api/contact"], form[action="/api/newsletter"]');
 if (demoMode) {
-  submissionForms.forEach(form => {
+  document.querySelectorAll('form[action="/api/newsletter"]').forEach(form => {
     form.querySelector('[role=status]').textContent = 'Demo only. Submissions are not sent or stored.';
   });
 }

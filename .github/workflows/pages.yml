@@ -24,7 +24,9 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
       - name: Enable demo mode
-        run: sed -i 's|</head>|<meta name="site-mode" content="demo"></head>|' site/*.html
+        run: |
+          sed -i "s|</head>|<meta name=\"site-mode\" content=\"demo\"><meta http-equiv=\"Content-Security-Policy\" content=\"form-action 'none'\"></head>|" site/*.html
+          sed -i 's/This preview saves messages on this Mac./Demo only. Submissions are not sent or stored./; s/>Save enquiry</>Try enquiry</' site/contact.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
