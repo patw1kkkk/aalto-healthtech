@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080A0D">
+  <title>Contact us · Aalto Healthtech</title>
+  <meta name="description" content="Contact Aalto Healthtech, volunteer with the team or find other ways to get involved.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M16 3 27 9.5v13L16 29 5 22.5v-13Z M16 7l7.5 4.5M23.5 20.5 16 25M8.5 20.5v-9%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=24">
+  <link rel="stylesheet" href="subpages.css">
+  <script defer src="app.js?v=4"></script>
+  <script defer src="subpages.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html"><b aria-hidden="true">⌬</b><span class="brand-name">aalto healthtech</span><span>.</span></a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu +</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="events.html">Events</a>
+      <a href="careers.html">Careers</a>
+      <a href="about.html">About us</a>
+      <a href="contact.html" aria-current="page">Contact us</a>
+    </nav>
+  </header>
+  <main id="main" class="subpage contact-page">
+    <div class="page-wrap contact-intro">
+      <section class="contact-info" aria-labelledby="contact-title">
+        <h1 id="contact-title">Contact <br>us<span>.</span></h1>
+        <p class="page-lede">Have a question, an event idea or a project to share? Get in touch with the team.</p>
+        <address>
+          <span>Otaniemi, Espoo, Finland</span>
+          <a href="mailto:hello@aaltohealthtech.example">hello@aaltohealthtech.example</a>
+          <small>Placeholder email address</small>
+        </address>
+        <a class="link" href="#get-involved">Get involved</a>
+      </section>
+      <section class="contact-panel" id="contact-form" aria-labelledby="form-title">
+        <h2 id="form-title">Write to us<span>.</span></h2>
+        <form class="contact-form" action="/api/contact" method="post">
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>General enquiry</option>
+            <option>Join the community</option>
+            <option>Event collaboration</option>
+            <option>Event registration</option>
+            <option>Opportunity</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" maxlength="4000" required></textarea>
+          <p class="page-note" id="contact-note">This preview saves messages on this Mac.</p>
+          <button type="submit" class="action" aria-describedby="contact-note">Save enquiry</button>
+          <p role="status"></p>
+          <noscript><p class="page-note">Enable JavaScript to submit this form.</p></noscript>
+        </form>
+      </section>
+    </div>
+
+    <section class="get-involved" id="get-involved" aria-labelledby="get-involved-title">
+      <div class="page-wrap">
+        <div class="involved-heading">
+          <h2 id="get-involved-title">Get involved<span>.</span></h2>
+          <p>Come along to an event or help the team organise what comes next.</p>
+        </div>
+        <div class="involved-grid">
+          <section class="volunteer-roles" aria-labelledby="volunteer-title">
+            <h3 id="volunteer-title">Open volunteer roles</h3>
+            <p class="page-note">Sample roles for this preview.</p>
+          <article class="volunteer-role">
+            <div>
+              <h4>Events coordinator</h4>
+              <p>Help plan excursions and After Hours events, from scheduling to welcoming guests.</p>
+            </div>
+            <a class="link" href="contact.html?topic=Join+the+community&amp;role=Events+coordinator#contact-form">Express interest<span class="sr-only"> in Events coordinator</span></a>
+          </article>
+          <article class="volunteer-role">
+            <div>
+              <h4>Communications volunteer</h4>
+              <p>Write event announcements and share what the community is working on.</p>
+            </div>
+            <a class="link" href="contact.html?topic=Join+the+community&amp;role=Communications+volunteer#contact-form">Express interest<span class="sr-only"> in Communications volunteer</span></a>
+          </article>
+          <article class="volunteer-role">
+            <div>
+              <h4>Partnerships volunteer</h4>
+              <p>Get to know local labs and healthtech teams and help set up collaborations.</p>
+            </div>
+            <a class="link" href="contact.html?topic=Join+the+community&amp;role=Partnerships+volunteer#contact-form">Express interest<span class="sr-only"> in Partnerships volunteer</span></a>
+          </article>
+          </section>
+
+          <section class="community-links" aria-labelledby="join-title">
+            <h3 id="join-title">Join the community</h3>
+            <p>Get to know us at an event or keep up with the programme through the newsletter.</p>
+            <a class="link" href="events.html">Explore events</a>
+            <a class="link" href="#newsletter">Join the newsletter</a>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer class="site-footer" id="newsletter">
+  <svg class="vascular-art footer-fibres" viewBox="0 0 960 235" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <path id="footer-fibre-red" pathLength="100" vector-effect="non-scaling-stroke"
+        d="M-18 29 C13 30 28 19 46 20 C62 20 72 35 91 44
+           C112 54 125 75 145 86 C170 100 193 116 226 120
+           C286 127 347 109 397 119 C424 124 443 137 469 143
+           C498 151 525 155 548 167 C573 181 596 194 623 196
+           C675 201 732 185 776 173 C799 167 808 159 832 163
+           C858 166 884 183 903 204 C912 215 917 231 916 249"/>
+      <path id="footer-fibre-blue" pathLength="100" vector-effect="non-scaling-stroke"
+        d="M-18 39 C14 38 32 28 49 29 C68 31 75 42 94 51
+           C119 63 132 84 151 97 C180 115 205 126 239 130
+           C294 136 345 121 393 129 C428 134 448 148 475 154
+           C507 161 534 169 554 181 C585 199 605 207 637 206
+           C689 207 736 193 778 183 C802 177 814 171 835 175
+           C857 178 879 195 891 213 C900 225 904 235 903 249"/>
+    </defs>
+    <use class="vascular-fibre vascular-fibre-red" href="#footer-fibre-red"/>
+    <use class="vascular-fibre vascular-fibre-blue" href="#footer-fibre-blue"/>
+    <path class="vascular-fibre vascular-fibre-red vascular-fibre-branch"
+      d="M145 86 C123 74 107 84 91 91 C78 97 71 113 66 126
+         M469 143 C493 149 502 134 520 129 C535 125 550 128 566 119
+         M832 163 C852 167 865 155 880 153 C897 151 913 158 924 157"/>
+    <path class="vascular-fibre vascular-fibre-blue vascular-fibre-branch"
+      d="M239 130 C261 132 273 142 288 145 C303 148 319 145 333 151
+         M637 206 C658 206 663 216 680 222 C696 228 715 225 729 232"/>
+    <use class="vascular-fibre-signal vascular-fibre-red" href="#footer-fibre-red"/>
+    <use class="vascular-fibre-signal vascular-fibre-blue" href="#footer-fibre-blue"/>
+  </svg>
+  <div class="footer-main">
+    <div class="footer-intro">
+      <section class="newsletter" aria-labelledby="newsletter-title">
+        <h2 id="newsletter-title">we have a newsletter <span>:)</span></h2>
+        <form action="/api/newsletter" method="post">
+          <div class="field">
+            <input type="email" id="subscriber" name="email" aria-label="Email address" placeholder="you@example.com" autocomplete="email" required>
+            <button type="submit">Subscribe <span aria-hidden="true">↗</span></button>
+          </div>
+          <fieldset>
+            <legend>Send me</legend>
+            <label><input type="checkbox" name="events"> Event updates</label>
+            <label><input type="checkbox" name="monthly"> Monthly digest</label>
+          </fieldset>
+          <p role="status"></p>
+        </form>
+      </section>
+      <div class="footer-identity">
+        <a class="brand footer-brand" href="index.html"><b aria-hidden="true">⌬</b> aalto healthtech<span>.</span></a>
+        <p class="footer-mission">Empowering the next generation of Finnish healthtech entrepreneurs.</p>
+      </div>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="careers.html">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Community</h3>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="about.html#board">Board</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+      <ul class="footer-contact" aria-label="Contact information">
+        <li class="footer-contact-name">A non-profit student association</li>
+        <li>Business ID: 0000000-0 (placeholder)</li>
+        <li>Otaniemi, Finland</li>
+        <li><a href="mailto:contact@example.com">contact@example.com</a> (placeholder)</li>
+        <li>
+          <a class="footer-linkedin" href="https://www.linkedin.com/">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 9h4v12H3zm6 0h4v1.6A4.4 4.4 0 0 1 17 9c3 0 4 1.8 4 4.8V21h-4v-6.3c0-1.5-.5-2.2-1.8-2.2-1.4 0-2.2.9-2.2 2.4V21H9z"/>
+            </svg>
+            LinkedIn
+          </a> (placeholder)
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <small class="footer-copyright">© 2026 Aalto Healthtech</small>
+  <a class="footer-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+</body>
+</html>
